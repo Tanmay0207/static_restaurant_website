@@ -1,0 +1,231 @@
+
+      .hero-section {
+        position: relative;
+        background: url("img/wallpaper_1 (4).jpg") no-repeat center center/cover;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        color: #fff;
+      }
+      .hero-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.6); /* dark overlay */
+        opacity: 0.3;
+      }
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        max-width: 600px;
+        padding: 20px;
+      }
+      .btn-custom {
+        background-color: #ff9800;
+        color: #fff;
+        font-weight: bold;
+      }
+      .btn-custom:hover {
+        background-color: #e68900;
+      }
+
+      /* Transparent Navbar */
+      .navbar {
+        background: rgba(216, 215, 215, 0.4) !important
+      }
+      .navbar .nav-link,
+      .navbar-brand {
+        color: #ff9800 !important;
+      }
+
+      /* about us section */
+      .about-img {
+        position: relative;
+        overflow: hidden;
+        border-radius: 10px;
+      }
+      .play-btn {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: #f0ad00;
+        color: white;
+        border-radius: 50%;
+        width: 70px;
+        height: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 28px;
+        cursor: pointer;
+      }
+
+
+      /* feature section  */
+
+          .feature-box i {
+      font-size: 48px;
+      color: #0d3b3d;
+      margin-bottom: 15px;
+    }
+    .section-subtitle {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #666;
+    }
+    .section-title {
+      font-weight: bold;
+      font-size: 2rem;
+    }
+
+
+
+    /* testimonial section  */
+      .testimonial-card {
+      border: 1px dashed #ccc;
+      border-radius: 8px;
+      padding: 20px;
+      background-color: #fff;
+      transition: box-shadow 0.3s ease-in-out;
+      border-top: 2px dotted #ccc;
+    }
+    .testimonial-card.active {
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      position: relative;
+    }
+    .testimonial-card.active::before {
+      content: "“”";
+      position: absolute;
+      top: 10px;
+      right: 20px;
+      font-size: 48px;
+      color: orange;
+    }
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      margin-top: 20px;
+    }
+    .testimonial-author img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    .section-title h2 {
+      font-weight: 700;
+    }
+    .btn-orange {
+      background-color: orange;
+      color: white;
+      border: none;
+      padding: 12px 30px;
+      font-weight: bold;
+      border-radius: 5px;
+    }
+    .slider-nav {
+      text-align: right;
+      margin-top: 30px;
+    }
+    .slider-nav button {
+      background-color: #f3f3f3;
+      border: none;
+      margin: 0 5px;
+      padding: 10px;
+      border-radius: 50%;
+    }
+
+    /* visitor  */
+        .stats-section {
+      padding: 60px 0;
+      background-color: #fff;
+      text-align: center;
+      border-top: 2px dotted #ccc;
+    }
+
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #0d1b2a;
+    }
+
+    .stat-number span {
+      color: orange;
+      font-weight: 500;
+    }
+
+    .stat-label {
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      margin-top: 10px;
+      color: #555;
+    }
+
+
+    /* contact section  */
+
+      .footer {
+      background-color: #0d1b2a;
+      padding: 60px 0 20px;
+	  color: #fff;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .footer h5 {
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .footer p, .footer a {
+      font-size: 0.95rem;
+      color: #ccc;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      color: orange;
+    }
+    .footer .read-more {
+      color: orange;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      font-weight: 500;
+      letter-spacing: 1px;
+      display: inline-block;
+      margin-top: 15px;
+    }
+    .footer .gallery img {
+      width: 50px;
+      height: 50px;
+      object-fit: cover;
+      border-radius: 4px;
+      margin-right: 5px;
+    }
+    .footer .social-icons a {
+      color: #fff;
+      margin-left: 15px;
+    }
+    .footer .social-icons a:hover {
+      color: orange;
+    }
+    .footer-bottom {
+      border-top: 1px dotted #555;
+      padding-top: 20px;
+      margin-top: 30px;
+      font-size: 0.85rem;
+      color: #aaa;
+    }
+    .back-to-top {
+      text-align: right;
+      color: orange;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
